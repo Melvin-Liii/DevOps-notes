@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
+# 以 Quartz 預設設定為基礎，只寫要改的部分
+extends: default
+configuration:
+  pageTitle: CKC102 資安工程班學習筆記
+  locale: zh-TW
+  # ↓ 改成你的 GitHub Pages 網址（不含 https://）
+  baseUrl: melvin-liii.github.io/DevOps-notes
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  theme:
+    typography:
+      header: Noto Sans TC
+      body: Noto Sans TC
+      code: IBM Plex Mono
+plugins:
+  # 關係圖：顯示文章互相引用的網狀圖
+  - source: "@quartz-community/graph"
+    options:
+      localGraph:
+        showTags: true
+      globalGraph:
+        showTags: true
+  # 左側檔案總管預設展開
+  - source: "@quartz-community/explorer"
+    options:
+      folderDefaultState: open
+  # 頁尾連結
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/Melvin-Liii/DevOps-notes
+        Discord Community: null # 移除預設的 Discord 連結

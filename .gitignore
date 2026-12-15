@@ -1,5 +1,15 @@
 # 不上傳到 GitHub 的檔案
-upload.sh
+*.sh
+審核PDF/
+
+# Obsidian 個人狀態
 .obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# 系統檔、本機預覽產生的檔案
 .DS_Store
 Thumbs.db
+public/
+.quartz-cache/
+node_modules/

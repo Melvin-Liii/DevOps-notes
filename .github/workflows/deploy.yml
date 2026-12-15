@@ -1,0 +1,35 @@
+# push 到 main 分支 → GitHub Actions 用 Quartz 把 content/ 的 Markdown 轉成 HTML → 發佈到 GitHub Pages
+name: Deploy Quartz site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # 也可以在 Actions 頁面手動執行
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # 抓完整 git 歷史，網頁才會顯示正確的建立/修改日期
+      - uses: quartz-community/action@v1 # 自動下載 Quartz、讀 quartz.config.yaml、build content/
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
