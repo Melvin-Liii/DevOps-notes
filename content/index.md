@@ -1,23 +1,10 @@
 ---
-title: CKC102 資安工程班 學習筆記
-description: 資安工程班課程筆記，用 LLM Wiki 方式整理，標籤與文章互相連結。
+title: CKC102 資安工程班 學習部落格
+description: 寫給三個月後的自己：資安工程班的學習文章。
 ---
 
-本機用 Obsidian 撰寫，推上 GitHub 後由 Quartz 自動轉成網頁。原始筆記來自 Notion「CKC102資安工程班」。
+這裡是我在 CKC102 資安工程班的學習文章：今天學了什麼、卡在哪、怎麼解決。
 
-## Git and GitHub
-| 主題 | 頁面 |
-|---|---|
-| 觀念 | [[Git概念與四個區域]]、[[Gitflow分支模型]] |
-| 指令基礎 | [[終端機常用指令]]、[[clone與設定身分]]、[[建立新版本]]、[[切換版本與push]] |
-| 分支 | [[分支建立切換合併]]、[[衝突解決]]、[[刪除分支]] |
-| 還原與整理 | [[revert-reset-rebase]] |
-
-## 整理中
-網路概論（待審核）、VMware、Cisco Packet Tracer、Linux Basic、Linux Shell Script、Linux Server、Kali Linux、Kubernetes
-
-## 來源
-- [[Notion-Git與GitHub]]
-
-## 紀錄
-- [[log|更新紀錄]]
+## Git 與部落格
+1. [[Git上傳到GitHub|從零開始：安裝 Git 並把筆記上傳到 GitHub]]（2026-12-14）
+2. [[部落格自動部署上線|用 GitHub Actions 讓部落格自動上線]]（2026-12-15）

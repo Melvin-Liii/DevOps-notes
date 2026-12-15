@@ -1,9 +1,0 @@
-{
-  "newFileLocation": "folder",
-  "newFileFolderPath": "content/wiki/concepts",
-  "attachmentFolderPath": "content/attachments",
-  "useMarkdownLinks": false,
-  "newLinkFormat": "shortest",
-  "alwaysUpdateLinks": true,
-  "showFrontmatter": true
-}
